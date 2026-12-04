@@ -1,0 +1,545 @@
+{
+  "patch_catalog": "16.23.1",
+  "profile_rows_ap_probable": 480,
+  "parsed_item_rows": 480,
+  "items": [
+    {
+      "id": "1082",
+      "name": "Sceau noir",
+      "games": 305,
+      "wins": 180,
+      "losses": 125,
+      "win_rate_pct": 59.0
+    },
+    {
+      "id": "3175",
+      "name": "Chaussures de lanceur de sorts",
+      "games": 303,
+      "wins": 191,
+      "losses": 112,
+      "win_rate_pct": 63.0
+    },
+    {
+      "id": "3364",
+      "name": "Brouilleur oraculaire",
+      "games": 288,
+      "wins": 183,
+      "losses": 105,
+      "win_rate_pct": 63.5
+    },
+    {
+      "id": "3152",
+      "name": "Ceinture-roquette Hextech",
+      "games": 256,
+      "wins": 167,
+      "losses": 89,
+      "win_rate_pct": 65.2
+    },
+    {
+      "id": "1056",
+      "name": "Anneau de Doran",
+      "games": 208,
+      "wins": 134,
+      "losses": 74,
+      "win_rate_pct": 64.4
+    },
+    {
+      "id": "3157",
+      "name": "Sablier de Zhonya",
+      "games": 202,
+      "wins": 132,
+      "losses": 70,
+      "win_rate_pct": 65.3
+    },
+    {
+      "id": "324005",
+      "name": "Mandat impérial",
+      "games": 200,
+      "wins": 134,
+      "losses": 66,
+      "win_rate_pct": 67.0
+    },
+    {
+      "id": "4646",
+      "name": "Onde orageuse",
+      "games": 155,
+      "wins": 95,
+      "losses": 60,
+      "win_rate_pct": 61.3
+    },
+    {
+      "id": "3340",
+      "name": "Balise camouflée",
+      "games": 152,
+      "wins": 99,
+      "losses": 53,
+      "win_rate_pct": 65.1
+    },
+    {
+      "id": "3041",
+      "name": "Voleur d'âmes de Mejai",
+      "games": 118,
+      "wins": 107,
+      "losses": 11,
+      "win_rate_pct": 90.7
+    },
+    {
+      "id": "1058",
+      "name": "Baguette trop grosse",
+      "games": 108,
+      "wins": 71,
+      "losses": 37,
+      "win_rate_pct": 65.7
+    },
+    {
+      "id": "4645",
+      "name": "Flamme-ombre",
+      "games": 91,
+      "wins": 60,
+      "losses": 31,
+      "win_rate_pct": 65.9
+    },
+    {
+      "id": "1052",
+      "name": "Tome d'amplification",
+      "games": 84,
+      "wins": 45,
+      "losses": 39,
+      "win_rate_pct": 53.6
+    },
+    {
+      "id": "3089",
+      "name": "Coiffe de Rabadon",
+      "games": 76,
+      "wins": 42,
+      "losses": 34,
+      "win_rate_pct": 55.3
+    },
+    {
+      "id": "3173",
+      "name": "Broyeuses à chaînes",
+      "games": 52,
+      "wins": 33,
+      "losses": 19,
+      "win_rate_pct": 63.5
+    },
+    {
+      "id": "3100",
+      "name": "Fléau de liche",
+      "games": 46,
+      "wins": 26,
+      "losses": 20,
+      "win_rate_pct": 56.5
+    },
+    {
+      "id": "3171",
+      "name": "Lucidité pourpre",
+      "games": 44,
+      "wins": 35,
+      "losses": 9,
+      "win_rate_pct": 79.5
+    },
+    {
+      "id": "3363",
+      "name": "Altération divinatoire",
+      "games": 40,
+      "wins": 23,
+      "losses": 17,
+      "win_rate_pct": 57.5
+    },
+    {
+      "id": "2421",
+      "name": "Protège-bras pulvérisé",
+      "games": 40,
+      "wins": 31,
+      "losses": 9,
+      "win_rate_pct": 77.5
+    },
+    {
+      "id": "3174",
+      "name": "Avancée blindée",
+      "games": 34,
+      "wins": 21,
+      "losses": 13,
+      "win_rate_pct": 61.8
+    },
+    {
+      "id": "3135",
+      "name": "Bâton du vide",
+      "games": 32,
+      "wins": 19,
+      "losses": 13,
+      "win_rate_pct": 59.4
+    },
+    {
+      "id": "2420",
+      "name": "Protège-bras du savant",
+      "games": 32,
+      "wins": 21,
+      "losses": 11,
+      "win_rate_pct": 65.6
+    },
+    {
+      "id": "4630",
+      "name": "Joyau putréfiant",
+      "games": 29,
+      "wins": 16,
+      "losses": 13,
+      "win_rate_pct": 55.2
+    },
+    {
+      "id": "3145",
+      "name": "Alternateur Hextech",
+      "games": 21,
+      "wins": 11,
+      "losses": 10,
+      "win_rate_pct": 52.4
+    },
+    {
+      "id": "2504",
+      "name": "Rookern kaénique",
+      "games": 20,
+      "wins": 14,
+      "losses": 6,
+      "win_rate_pct": 70.0
+    },
+    {
+      "id": "2031",
+      "name": "Potion rechargeable",
+      "games": 18,
+      "wins": 10,
+      "losses": 8,
+      "win_rate_pct": 55.6
+    },
+    {
+      "id": "1026",
+      "name": "Baguette explosive",
+      "games": 17,
+      "wins": 8,
+      "losses": 9,
+      "win_rate_pct": 47.1
+    },
+    {
+      "id": "2055",
+      "name": "Balise de contrôle",
+      "games": 17,
+      "wins": 7,
+      "losses": 10,
+      "win_rate_pct": 41.2
+    },
+    {
+      "id": "3108",
+      "name": "Codex méphitique",
+      "games": 16,
+      "wins": 11,
+      "losses": 5,
+      "win_rate_pct": 68.8
+    },
+    {
+      "id": "3137",
+      "name": "Fleur de crypte",
+      "games": 16,
+      "wins": 8,
+      "losses": 8,
+      "win_rate_pct": 50.0
+    },
+    {
+      "id": "3147",
+      "name": "Déguisement hanté",
+      "games": 15,
+      "wins": 7,
+      "losses": 8,
+      "win_rate_pct": 46.7
+    },
+    {
+      "id": "4633",
+      "name": "Créateur de failles",
+      "games": 14,
+      "wins": 9,
+      "losses": 5,
+      "win_rate_pct": 64.3
+    },
+    {
+      "id": "4642",
+      "name": "Miroir en verre de Bandle",
+      "games": 14,
+      "wins": 8,
+      "losses": 6,
+      "win_rate_pct": 57.1
+    },
+    {
+      "id": "6653",
+      "name": "Tourment de Liandry",
+      "games": 13,
+      "wins": 12,
+      "losses": 1,
+      "win_rate_pct": 92.3
+    },
+    {
+      "id": "3916",
+      "name": "Orbe de l'oubli",
+      "games": 12,
+      "wins": 8,
+      "losses": 4,
+      "win_rate_pct": 66.7
+    },
+    {
+      "id": "3170",
+      "name": "Célérité martiale",
+      "games": 11,
+      "wins": 5,
+      "losses": 6,
+      "win_rate_pct": 45.5
+    },
+    {
+      "id": "3020",
+      "name": "Chaussures de sorcier",
+      "games": 10,
+      "wins": 5,
+      "losses": 5,
+      "win_rate_pct": 50.0
+    },
+    {
+      "id": "3143",
+      "name": "Présage de Randuin",
+      "games": 10,
+      "wins": 8,
+      "losses": 2,
+      "win_rate_pct": 80.0
+    },
+    {
+      "id": "3047",
+      "name": "Coques en acier",
+      "games": 9,
+      "wins": 5,
+      "losses": 4,
+      "win_rate_pct": 55.6
+    },
+    {
+      "id": "3111",
+      "name": "Sandales de Mercure",
+      "games": 8,
+      "wins": 6,
+      "losses": 2,
+      "win_rate_pct": 75.0
+    },
+    {
+      "id": "3082",
+      "name": "Mailles du gardien",
+      "games": 7,
+      "wins": 5,
+      "losses": 2,
+      "win_rate_pct": 71.4
+    },
+    {
+      "id": "8010",
+      "name": "Malédiction du sanguinaire",
+      "games": 7,
+      "wins": 3,
+      "losses": 4,
+      "win_rate_pct": 42.9
+    },
+    {
+      "id": "6664",
+      "name": "Rayonnement du vide",
+      "games": 7,
+      "wins": 4,
+      "losses": 3,
+      "win_rate_pct": 57.1
+    },
+    {
+      "id": "3102",
+      "name": "Voile de la banshee",
+      "games": 7,
+      "wins": 4,
+      "losses": 3,
+      "win_rate_pct": 57.1
+    },
+    {
+      "id": "1001",
+      "name": "Bottes",
+      "games": 6,
+      "wins": 2,
+      "losses": 4,
+      "win_rate_pct": 33.3
+    },
+    {
+      "id": "328020",
+      "name": "Masque abyssal",
+      "games": 5,
+      "wins": 4,
+      "losses": 1,
+      "win_rate_pct": 80.0
+    },
+    {
+      "id": "4629",
+      "name": "Volonté cosmique",
+      "games": 4,
+      "wins": 1,
+      "losses": 3,
+      "win_rate_pct": 25.0
+    },
+    {
+      "id": "1029",
+      "name": "Armure d'étoffe",
+      "games": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_rate_pct": 66.7
+    },
+    {
+      "id": "3076",
+      "name": "Armure roncière",
+      "games": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_rate_pct": 66.7
+    },
+    {
+      "id": "3110",
+      "name": "Cœur gelé",
+      "games": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_rate_pct": 66.7
+    },
+    {
+      "id": "1057",
+      "name": "Manteau de Négatron",
+      "games": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_rate_pct": 66.7
+    },
+    {
+      "id": "3068",
+      "name": "Égide solaire",
+      "games": 3,
+      "wins": 2,
+      "losses": 1,
+      "win_rate_pct": 66.7
+    },
+    {
+      "id": "4632",
+      "name": "Barrière verdoyante",
+      "games": 2,
+      "wins": 2,
+      "losses": 0,
+      "win_rate_pct": 100.0
+    },
+    {
+      "id": "1011",
+      "name": "Ceinture du géant",
+      "games": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_rate_pct": 50.0
+    },
+    {
+      "id": "1031",
+      "name": "Cotte de mailles",
+      "games": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_rate_pct": 50.0
+    },
+    {
+      "id": "3113",
+      "name": "Feu follet éthéré",
+      "games": 2,
+      "wins": 1,
+      "losses": 1,
+      "win_rate_pct": 50.0
+    },
+    {
+      "id": "3067",
+      "name": "Gemme exaltante",
+      "games": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_rate_pct": 0.0
+    },
+    {
+      "id": "6665",
+      "name": "Jak'Sho, le Protéiforme",
+      "games": 2,
+      "wins": 2,
+      "losses": 0,
+      "win_rate_pct": 100.0
+    },
+    {
+      "id": "3211",
+      "name": "Manteau de spectre",
+      "games": 2,
+      "wins": 2,
+      "losses": 0,
+      "win_rate_pct": 100.0
+    },
+    {
+      "id": "2022",
+      "name": "Poussière luisante",
+      "games": 2,
+      "wins": 0,
+      "losses": 2,
+      "win_rate_pct": 0.0
+    },
+    {
+      "id": "3168",
+      "name": "Voie immortelle",
+      "games": 2,
+      "wins": 2,
+      "losses": 0,
+      "win_rate_pct": 100.0
+    },
+    {
+      "id": "1054",
+      "name": "Bouclier de Doran",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_rate_pct": 100.0
+    },
+    {
+      "id": "2065",
+      "name": "Chant de guerre de Shurelya",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_rate_pct": 100.0
+    },
+    {
+      "id": "3075",
+      "name": "Cotte épineuse",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_rate_pct": 100.0
+    },
+    {
+      "id": "1028",
+      "name": "Cristal de rubis",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_rate_pct": 100.0
+    },
+    {
+      "id": "3165",
+      "name": "Morellonomicon",
+      "games": 1,
+      "wins": 1,
+      "losses": 0,
+      "win_rate_pct": 100.0
+    },
+    {
+      "id": "3869",
+      "name": "Opposition céleste",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "win_rate_pct": 0.0
+    }
+  ],
+  "parse_failures": [],
+  "caveat": "Item présences comptées dans l’inventaire final du résumé de profil. Le résumé n’indique pas l’ordre d’achat; les fréquences sont observationnelles, confondues par profil, matchup, patch et résultat; elles ne sont pas des WR causaux ni par champion adverse."
+}

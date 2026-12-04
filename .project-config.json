@@ -1,0 +1,37 @@
+{
+  "build_command": "pnpm run build",
+  "capabilities": [],
+  "dev_command": "pnpm run dev",
+  "env_vars": {
+    "MANUS_WEBDEV_PROJECT_ID": "LJH9XNQypK4bjVpgAopuZK"
+  },
+  "experiments": null,
+  "git_remote": {
+    "repo_url": "https://7f0548f6b28a1758d9bf7be630d36cb4.artifacts.cloudflare.net/git/prod/LJH9XNQypK4bjVpgAopuZK.git",
+    "expiration": "2026-12-03T20:38:24.036Z",
+    "token": "art_v2_x_a54f4acdaf40385bbc985ed8f07301e9e355cc16?expires=1796330304",
+    "backend": "GIT_BACKEND_ARTIFACTS"
+  },
+  "name": "galio-ap-matchup",
+  "path": "/home/ubuntu/galio-ap-matchup",
+  "port": 3000,
+  "runtime_endpoints": null,
+  "secrets": {
+    "BUILT_IN_FORGE_API_KEY": "n3FUALLh5cjNty3L9BUMeT",
+    "BUILT_IN_FORGE_API_URL": "https://forge.manus.ai",
+    "JWT_SECRET": "JaEwA2afEyrA5jHCpa3grx",
+    "OAUTH_SERVER_URL": "https://api.manus.im",
+    "OWNER_NAME": "pro zacheo",
+    "OWNER_OPEN_ID": "X7MmEQAnPvBF66Nc9hkZhL",
+    "VITE_ANALYTICS_ENDPOINT": "https://manus-analytics.com",
+    "VITE_ANALYTICS_WEBSITE_ID": "393dcee9-7277-4d79-8dee-2f7f0c41ea0d",
+    "VITE_APP_ID": "LJH9XNQypK4bjVpgAopuZK",
+    "VITE_APP_LOGO": "",
+    "VITE_APP_TITLE": "Galio AP Matchup",
+    "VITE_FRONTEND_FORGE_API_KEY": "Q5p3BJRHznw5MDFm6DnwQJ",
+    "VITE_FRONTEND_FORGE_API_URL": "https://forge.manus.ai",
+    "VITE_OAUTH_PORTAL_URL": "https://manus.im"
+  },
+  "template_id": "web-static",
+  "test_command": "pnpm test"
+}

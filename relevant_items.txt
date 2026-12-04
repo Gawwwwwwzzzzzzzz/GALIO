@@ -1,0 +1,107 @@
+
+## Doran
+1054 | Bouclier de Doran | SR= True | stats= {'FlatHPPoolMod': 110, 'FlatHPRegenMod': 0.8} | from= None | into= None
+1055 | Lame de Doran | SR= True | stats= {'FlatHPPoolMod': 80, 'FlatPhysicalDamageMod': 10} | from= None | into= None
+1056 | Anneau de Doran | SR= True | stats= {'FlatHPPoolMod': 90, 'FlatMagicDamageMod': 18} | from= None | into= None
+1086 | Arc de Doran | SR= True | stats= {'FlatPhysicalDamageMod': 7, 'PercentAttackSpeedMod': 0.15} | from= None | into= None
+1120 | Casque de Doran | SR= True | stats= {'FlatSpellBlockMod': 8, 'FlatHPPoolMod': 150, 'FlatArmorMod': 8} | from= None | into= None
+771054 | Bouclier de Doran | SR= False | stats= {'FlatHPPoolMod': 100, 'FlatHPRegenMod': 2} | from= None | into= None
+771055 | Lame de Doran | SR= False | stats= {'FlatHPPoolMod': 80, 'FlatPhysicalDamageMod': 10} | from= None | into= None
+771056 | Anneau de Doran | SR= False | stats= {'FlatHPPoolMod': 60, 'FlatMagicDamageMod': 15} | from= None | into= None
+
+## Sceau noir
+1082 | Sceau noir | SR= True | stats= {'FlatHPPoolMod': 50, 'FlatMagicDamageMod': 15} | from= None | into= ['3041']
+
+## Roquette
+223152 | Ceinture-roquette Hextech | SR= False | stats= {'FlatHPPoolMod': 400, 'FlatMagicDamageMod': 95} | from= None | into= None
+3152 | Ceinture-roquette Hextech | SR= True | stats= {'FlatHPPoolMod': 350, 'FlatMagicDamageMod': 60} | from= ['3145', '3067', '1028'] | into= None
+
+## sorcier
+223020 | Chaussures de sorcier | SR= False | stats= {'FlatMovementSpeedMod': 55} | from= None | into= None
+3020 | Chaussures de sorcier | SR= True | stats= {'FlatMovementSpeedMod': 45} | from= ['1001'] | into= ['3175']
+773020 | Chaussures de sorcier | SR= False | stats= {} | from= ['771001'] | into= None
+
+## lanceur de sorts
+3175 | Chaussures de lanceur de sorts | SR= True | stats= {'FlatMovementSpeedMod': 45} | from= ['3020'] | into= None
+
+## Zhonya
+223157 | Sablier de Zhonya | SR= False | stats= {'FlatMagicDamageMod': 80, 'FlatArmorMod': 50} | from= None | into= None
+3157 | Sablier de Zhonya | SR= True | stats= {'FlatMagicDamageMod': 105, 'FlatArmorMod': 50} | from= ['1058', '2420'] | into= None
+773157 | Sablier de Zhonya | SR= False | stats= {'FlatMagicDamageMod': 120, 'FlatArmorMod': 50} | from= ['773191', '771058'] | into= None
+
+## Flamme-ombre
+224645 | Flamme-ombre | SR= False | stats= {'FlatMagicDamageMod': 90} | from= None | into= None
+4645 | Flamme-ombre | SR= True | stats= {'FlatMagicDamageMod': 110} | from= ['3145', '1058'] | into= None
+
+## Rabadon
+223089 | Coiffe de Rabadon | SR= False | stats= {'FlatMagicDamageMod': 65} | from= None | into= None
+3089 | Coiffe de Rabadon | SR= True | stats= {'FlatMagicDamageMod': 130} | from= ['1058', '1058'] | into= None
+773089 | Coiffe de Rabadon | SR= False | stats= {'FlatMagicDamageMod': 120} | from= ['771058', '771026'] | into= None
+
+## vide
+223135 | Bâton du vide | SR= False | stats= {'FlatMagicDamageMod': 65} | from= None | into= None
+226664 | Rayonnement du vide | SR= False | stats= {'FlatSpellBlockMod': 40, 'FlatHPPoolMod': 450} | from= None | into= None
+3135 | Bâton du vide | SR= True | stats= {'FlatMagicDamageMod': 95} | from= ['4630', '1026'] | into= None
+6664 | Rayonnement du vide | SR= True | stats= {'FlatSpellBlockMod': 40, 'FlatHPPoolMod': 400} | from= ['6660', '3211'] | into= None
+773135 | Bâton du vide | SR= False | stats= {'FlatMagicDamageMod': 70} | from= ['771026', '771052'] | into= None
+
+## Mejai
+3041 | Voleur d'âmes de Mejai | SR= True | stats= {'FlatHPPoolMod': 100, 'FlatMagicDamageMod': 20} | from= ['1082'] | into= None
+773041 | Voleur d'âmes de Mejai | SR= False | stats= {'FlatMagicDamageMod': 20} | from= ['771052'] | into= None
+
+## Onde orageuse
+224646 | Onde orageuse | SR= False | stats= {'FlatMagicDamageMod': 90, 'PercentMovementSpeedMod': 0.04} | from= None | into= None
+4646 | Onde orageuse | SR= True | stats= {'FlatMagicDamageMod': 90, 'PercentMovementSpeedMod': 0.06} | from= ['3145', '3113'] | into= None
+
+## Mandat impérial
+224005 | Mandat impérial | SR= False | stats= {'FlatMagicDamageMod': 60} | from= None | into= None
+324005 | Mandat impérial | SR= True | stats= {'FlatMagicDamageMod': 65} | from= ['1026', '4642'] | into= None
+4005 | Mandat impérial | SR= True | stats= {'FlatMagicDamageMod': 60} | from= ['1052', '4642', '1052'] | into= None
+
+## Luden
+226655 | Écho de Luden | SR= False | stats= {'FlatMPPoolMod': 600, 'FlatMagicDamageMod': 85} | from= None | into= None
+6655 | Écho de Luden | SR= True | stats= {'FlatMPPoolMod': 600, 'FlatMagicDamageMod': 100} | from= ['3802', '3145'] | into= None
+
+## Liandry
+226653 | Affliction de Liandry | SR= False | stats= {'FlatHPPoolMod': 250, 'FlatMagicDamageMod': 50} | from= None | into= None
+6653 | Tourment de Liandry | SR= True | stats= {'FlatHPPoolMod': 300, 'FlatMagicDamageMod': 60} | from= ['3147', '2508'] | into= None
+773151 | Tourment de Liandry | SR= False | stats= {'FlatHPPoolMod': 300, 'FlatMagicDamageMod': 50} | from= ['773136', '771052'] | into= None
+
+## Voile de la banshee
+223102 | Voile de la banshee | SR= False | stats= {'FlatSpellBlockMod': 40, 'FlatMagicDamageMod': 80} | from= None | into= None
+3102 | Voile de la banshee | SR= True | stats= {'FlatSpellBlockMod': 40, 'FlatMagicDamageMod': 105} | from= ['1058', '4632'] | into= None
+773102 | Voile de la banshee | SR= False | stats= {'FlatSpellBlockMod': 55, 'FlatHPPoolMod': 450} | from= ['773211', '771028'] | into= None
+
+## Banshee
+
+## Riftmaker
+
+## faille
+224633 | Créateur de failles | SR= False | stats= {'FlatHPPoolMod': 350, 'FlatMagicDamageMod': 60} | from= None | into= None
+4633 | Créateur de failles | SR= True | stats= {'FlatHPPoolMod': 350, 'FlatMagicDamageMod': 70} | from= ['3147', '3108'] | into= None
+
+## Volonté cosmique
+224629 | Volonté cosmique | SR= False | stats= {'FlatHPPoolMod': 350, 'FlatMagicDamageMod': 65, 'PercentMovementSpeedMod': 0.04} | from= None | into= None
+4629 | Volonté cosmique | SR= True | stats= {'FlatHPPoolMod': 350, 'FlatMagicDamageMod': 70, 'PercentMovementSpeedMod': 0.04} | from= ['3067', '3113', '3108'] | into= None
+
+## Protège-bras
+2420 | Protège-bras du savant | SR= True | stats= {'FlatMagicDamageMod': 40, 'FlatArmorMod': 25} | from= ['1052', '1029', '1052'] | into= ['3157']
+2421 | Protège-bras pulvérisé | SR= True | stats= {'FlatMagicDamageMod': 40, 'FlatArmorMod': 25} | from= ['1052', '1029', '1052'] | into= ['3157']
+773191 | Protège-bras du savant | SR= False | stats= {'FlatMagicDamageMod': 20, 'FlatArmorMod': 30} | from= ['771029', '771052', '771029'] | into= ['773161', '773157']
+
+## Alternateur Hextech
+3145 | Alternateur Hextech | SR= True | stats= {'FlatMagicDamageMod': 45} | from= ['1052', '1052'] | into= ['4645', '4636', '3146', '6655', '3152', '4646']
+
+## Bottes
+1001 | Bottes | SR= True | stats= {'FlatMovementSpeedMod': 25} | from= None | into= ['3005', '3047', '3008', '3006', '3009', '3010', '3020', '3111', '3117', '3158']
+223005 | Bottes fantomatiques | SR= False | stats= {'FlatMovementSpeedMod': 70} | from= None | into= None
+223009 | Bottes de célérité | SR= False | stats= {'FlatMovementSpeedMod': 70} | from= None | into= None
+223158 | Bottes de lucidité | SR= False | stats= {'FlatMovementSpeedMod': 45} | from= None | into= None
+3005 | Bottes fantomatiques | SR= False | stats= {'FlatMovementSpeedMod': 45} | from= ['1001'] | into= None
+3009 | Bottes de célérité | SR= True | stats= {'FlatMovementSpeedMod': 55} | from= ['1001'] | into= ['3170']
+3117 | Bottes de mobilité | SR= True | stats= {'FlatMovementSpeedMod': 45} | from= ['1001'] | into= None
+3158 | Bottes de lucidité | SR= True | stats= {'FlatMovementSpeedMod': 45} | from= ['1001', '2022'] | into= ['3171']
+771001 | Bottes de vitesse | SR= False | stats= {} | from= None | into= ['773020', '773117', '773111', '773006', '773009', '773047', '773158']
+773009 | Bottes de célérité | SR= False | stats= {} | from= ['771001'] | into= None
+773117 | Bottes de mobilité | SR= False | stats= {} | from= ['771001'] | into= None
+773158 | Bottes de lucidité | SR= False | stats= {} | from= ['771001'] | into= None
